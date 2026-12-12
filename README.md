@@ -147,3 +147,12 @@ Source issue requiring developer attention: Terms section 12 still states that t
 ### Coloring Book & Learn legal documents
 
 The [Privacy Policy](https://xassetss.github.io/coloring-book-learn/privacy-policy.html) and [Terms of Use](https://xassetss.github.io/coloring-book-learn/term-of-use.html) are imported into `privacy/coloring-book/index.html` and `terms/coloring-book/index.html`. Both retain their full text and November 8, 2026 update date. The Terms link to the local Privacy Policy. The app detail page links to both local documents, and the original URLs remain unchanged.
+
+
+## Hourvia
+
+Added `/apps/hourvia/` and the Homepage card on 2026-12-12 using the official US App Store listing (ID 6835041068). Icon is a local 512 × 512 PNG; eight official iPhone screenshots are stored as optimized WebP in `assets/screenshots/hourvia/`, preserving their full frames and store order. Store links use the supplied Apple and Google URLs. Marketing content is based on the official listing and describes earnings as estimates.
+
+An approved editorial banner is still needed at `assets/banners/hourvia.webp` (recommended 1440 × 900, 16:10, ideally under 250 KB). Until supplied, the labeled banner placeholder remains and no missing image is requested. Add the file and set `bannerAvailable` to true. Social metadata uses the official icon meanwhile.
+
+Existing local legal documents are reused at `earning-tracker/privacy-policy.html` and `earning-tracker/terms-of-use.html`, preserving their URLs and text. No new legal declarations were generated. Homepage structure and existing apps remain unchanged; the collection count is now six.

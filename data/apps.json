@@ -449,5 +449,112 @@
       "galleryLabel": "Ảnh màn hình ứng dụng, cuộn ngang"
     },
     "privacyPolicyUrl": null
+  },
+  {
+    "id": "hourvia",
+    "name": "Hourvia",
+    "category": "WORK & PRODUCTIVITY",
+    "description": "Track your work hours and understand your estimated earnings, all in one place.",
+    "symbol": "H",
+    "appStoreUrl": "https://apps.apple.com/us/app/hourvia-work-hours-tracker/id6835041068",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.xassets.earning",
+    "banner": "assets/banners/hourvia.webp",
+    "bannerAvailable": false,
+    "icon": "assets/icons/hourvia.png",
+    "iconAvailable": true,
+    "slug": "hourvia",
+    "detailUrl": "apps/hourvia/",
+    "tagline": "Track your time. Know your worth.",
+    "introduction": "Bring your work hours, jobs and estimated earnings together in one organized workspace.",
+    "privacyPolicyUrl": "earning-tracker/privacy-policy.html",
+    "termsOfUseUrl": "earning-tracker/terms-of-use.html",
+    "detail": {
+      "eyebrow": "THE EXPERIENCE",
+      "headline": "Your workday, clearly in view.",
+      "description": [
+        "Hourvia helps you record work hours, manage different jobs and understand your estimated earnings. Clock in and out, track breaks, or add shifts manually with Quick Log.",
+        "Review your work history and pay periods at your own pace. Earnings are estimates based on your recorded work and configured pay rules."
+      ],
+      "featuresTitle": "A clearer picture of your work.",
+      "features": [
+        {
+          "icon": "book-text",
+          "title": "Track Hours and Breaks",
+          "description": "Clock in and out, record paid and unpaid breaks, or add and edit shifts manually."
+        },
+        {
+          "icon": "sun",
+          "title": "Understand Your Earnings",
+          "description": "Review estimated pay, overtime, tips and bonuses with clear earnings breakdowns."
+        },
+        {
+          "icon": "bookmark",
+          "title": "Keep Your Jobs Organized",
+          "description": "Manage work records and pay schedules. The free plan includes one active job and up to 15 records; Pro unlocks more."
+        }
+      ],
+      "screenshots": [
+        {
+          "src": "assets/screenshots/hourvia/iphone-01.webp",
+          "label": "Track Your Work",
+          "alt": "Hourvia home screen for work time tracking.",
+          "width": 852,
+          "height": 1852
+        },
+        {
+          "src": "assets/screenshots/hourvia/iphone-02.webp",
+          "label": "Live Activity",
+          "alt": "Hourvia active timer on the iPhone Lock Screen.",
+          "width": 852,
+          "height": 1852
+        },
+        {
+          "src": "assets/screenshots/hourvia/iphone-03.webp",
+          "label": "Home Screen Widgets",
+          "alt": "Hourvia widgets for tracking work from the Home Screen.",
+          "width": 852,
+          "height": 1852
+        },
+        {
+          "src": "assets/screenshots/hourvia/iphone-04.webp",
+          "label": "Understand Your Earnings",
+          "alt": "Hourvia earnings breakdown.",
+          "width": 852,
+          "height": 1852
+        },
+        {
+          "src": "assets/screenshots/hourvia/iphone-05.webp",
+          "label": "Manage Multiple Jobs",
+          "alt": "Hourvia job management with individual pay rates.",
+          "width": 852,
+          "height": 1852
+        },
+        {
+          "src": "assets/screenshots/hourvia/iphone-06.webp",
+          "label": "Work Calendar",
+          "alt": "Hourvia calendar showing recorded work.",
+          "width": 852,
+          "height": 1852
+        },
+        {
+          "src": "assets/screenshots/hourvia/iphone-07.webp",
+          "label": "Shift Details",
+          "alt": "Hourvia shift record showing working time and breaks.",
+          "width": 852,
+          "height": 1852
+        },
+        {
+          "src": "assets/screenshots/hourvia/iphone-08.webp",
+          "label": "Pay Periods",
+          "alt": "Hourvia pay period summary.",
+          "width": 852,
+          "height": 1852
+        }
+      ],
+      "screenshotsTitle": "A closer look",
+      "screenshotsDescription": "Explore Hourvia on iPhone. Widgets and Live Activities depend on your device and iOS version.",
+      "ctaTitle": "Make your work hours count.",
+      "ctaDescription": "Start tracking your time and estimated earnings with Hourvia."
+    }
   }
 ]
