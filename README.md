@@ -153,6 +153,6 @@ The [Privacy Policy](https://xassetss.github.io/coloring-book-learn/privacy-poli
 
 Added `/apps/hourvia/` and the Homepage card on 2026-12-12 using the official US App Store listing (ID 6835041068). Icon is a local 512 × 512 PNG; eight official iPhone screenshots are stored as optimized WebP in `assets/screenshots/hourvia/`, preserving their full frames and store order. Store links use the supplied Apple and Google URLs. Marketing content is based on the official listing and describes earnings as estimates.
 
-An approved editorial banner is still needed at `assets/banners/hourvia.webp` (recommended 1440 × 900, 16:10, ideally under 250 KB). Until supplied, the labeled banner placeholder remains and no missing image is requested. Add the file and set `bannerAvailable` to true. Social metadata uses the official icon meanwhile.
+The owner-supplied Hourvia banner is integrated at `assets/banners/hourvia.webp`, optimized to 1440 × 900 WebP (16:10). A slight centered crop removes only background from the top and bottom of the 3840 × 2560 source. Social metadata reuses this banner. Hourvia appears first; all six Homepage cards have equal width and stretch to the same height within each row, in a two-column desktop grid and single-column mobile layout.
 
 Existing local legal documents are reused at `earning-tracker/privacy-policy.html` and `earning-tracker/terms-of-use.html`, preserving their URLs and text. No new legal declarations were generated. Homepage structure and existing apps remain unchanged; the collection count is now six.
